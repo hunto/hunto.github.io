@@ -1,5 +1,38 @@
 [
   {
+    "slug": "road",
+    "title": "ROAD: Modern Adversarial Training for Simple One-Step Distillation at Scale",
+    "paper_url": "https://arxiv.org/abs/2610.39539",
+    "core_idea_summary": "以单一对抗目标与轻量表征空间判别器实现大规模文生图一步蒸馏：用 Lipschitz 约束的 Transformer 判别头匹配视觉编码器语义，周期性重采样特征混合防止共适应退化，并用 Jacobian R1 正则化稠密向量 Logits。",
+    "visual_metaphor": "左侧磨砂噪声块经深红单步箭头直达象牙白生成图块，经周期旋转磨砂棱镜汇入深灰模块化 Transformer 判别器，底部深红 Jacobian R1 反馈回路闭环回传。",
+    "prompt_used": "4:3 full-bleed pale slate-blue studio illustration showing a frosted noise cube leaping via a crimson arrow into an alabaster ceramic tile (\"One-Step Generator\"), passing through a rotated frosted-glass prism (\"Periodic Mixing\") into a dark-slate modular ceramic block (\"Transformer Critic\"), with a bottom crimson return arrow labeled \"Jacobian R1\".",
+    "output_path": "assets/teasers_gen/road.webp",
+    "palette": "清透石板蓝",
+    "source_used": "https://arxiv.org/abs/2610.39539"
+  },
+  {
+    "slug": "linmorph",
+    "title": "LinMorph: Learning to Morph Softmax Weights for Efficient Video DiT Linearization",
+    "paper_url": "https://arxiv.org/abs/2610.17914",
+    "core_idea_summary": "将预训练视频 DiT 的后线性化重塑为可学习的权重形变问题：通过跨参数共享形变映射让目标 Gated DeltaNet 参数联合融合预训练 Q/K/V/O 投影，实现权重空间高效初始化与渐进蒸馏恢复。",
+    "visual_metaphor": "左侧四层深灰 Softmax 权重板经琥珀金跨参数连线穿过磨砂棱镜形变，汇聚为三块象牙白 Gated DeltaNet 模块并驱动三帧半透明视频胶片。",
+    "prompt_used": "4:3 soft sage-celadon studio illustration showing four stacked charcoal ceramic \"Softmax Weights\" slabs feeding muted amber-gold cross-parameter threads through a frosted-glass \"Weight Morphism\" prism into three warm-ivory \"Gated DeltaNet\" blocks and via a crisp arrow into a three-frame translucent \"Video DiT\" filmstrip.",
+    "output_path": "assets/teasers_gen/linmorph.webp",
+    "palette": "浅青鼠尾草",
+    "source_used": "https://arxiv.org/abs/2610.17914"
+  },
+  {
+    "slug": "traj_lewm",
+    "title": "Traj-LeWM: Path-Aware World-Model Planning via Latent Trajectory Cost",
+    "paper_url": "https://arxiv.org/abs/2608.14125",
+    "core_idea_summary": "在轻量像素世界模型 LeWM 的端点距离评分之外引入目标条件潜空间轨迹代价（LTC），在训练中以轨迹偏好塑形表征，在规划时联合端点得分与中间路径质量排序候选轨迹。",
+    "visual_metaphor": "淡雾紫灰底上的陶瓷潜空间台面，两条淡灰虚线轨迹触碰或绕远中央障碍，一条朱红路点珠链轨迹沿最优路径绕障直达带虚线终点环的目标，旁侧磨砂玻璃刻度带全程评估路径代价。",
+    "prompt_used": "4:3 pale smoky lavender-slate studio illustration showing a dark-slate start sphere, two muted dashed poor trajectories around/clipping a central pale ceramic obstacle, a bold terracotta-vermilion waypoint-beaded trajectory labeled \"Path-Aware Planning\" evaluated along its full curve by a frosted-glass tick ribbon labeled \"Latent Trajectory Cost\", and a ringed target disc surrounded by a dotted ring labeled \"Endpoint Score\".",
+    "output_path": "assets/teasers_gen/traj_lewm.webp",
+    "palette": "清透雾紫灰",
+    "source_used": "https://arxiv.org/abs/2608.14125"
+  },
+  {
     "slug": "auriga",
     "title": "Auriga Technical Report: A Task-Agnostic Agent Harness for Zero-Shot Embodied Manipulation",
     "paper_url": "https://arxiv.org/abs/2611.01112",
