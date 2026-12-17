@@ -2868,11 +2868,15 @@ p:last-child {
 
     /* Subpage mobile refinements */
     .pub-header-row {
-        margin-bottom: 12px;
+        margin-bottom: 10px;
     }
 
     .pub-header-row .cofirst-note {
-        display: none;
+        order: 3;
+        width: 100%;
+        margin-left: 0;
+        margin-top: 2px;
+        font-size: 0.75rem;
     }
 
     .filter-bar {
@@ -2926,17 +2930,13 @@ p:last-child {
     }
 
     #publications li.paper .author {
-        margin-top: 3px;
-        font-size: 0.79rem;
-        line-height: 1.42;
-    }
-
-    #publications li.paper .author .au-list {
-        display: none;
+        margin-top: 4px;
+        font-size: 0.78rem;
+        line-height: 1.44;
     }
 
     #publications li.paper .author .au-venue {
-        margin-top: 0;
+        margin-top: 2px;
     }
 
     #publications li.paper p {
